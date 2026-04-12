@@ -1,0 +1,43 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Auto-generated solution and project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Visual Studio cache
+.vs/
+
+# Unity3D generated meta for crash reports
+sysinfo.txt
+
+# Build artifacts in repository root
+*.exe
+*_Data/
+*_BurstDebugInformation_DoNotShip/
+MonoBleedingEdge/
+D3D12/
+UnityPlayer.dll
+UnityCrashHandler64.exe
+
+# OS/editor
+.DS_Store
+Thumbs.db
